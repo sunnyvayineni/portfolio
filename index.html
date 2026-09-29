@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vayineni Srivatsava (Sunny) — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Vayineni Srivatsava (Sunny). Builder, software developer, and B.Tech CSE student at KL University (2024-2028). Creator of PreBreak." />
+  
+  <!-- Modern Clean Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <button class="logo-btn" id="logoBtn" aria-label="Go to Overview">PORTFOLIO</button>
+        
+        <div class="header-right">
+          <!-- Mobile Current Slide Text -->
+          <div class="mobile-current-slide" id="mobileCurrentSlide">01 -> IDENTITY</div>
+
+          <nav aria-label="Main Navigation" class="desktop-nav">
+            <ul class="nav-links">
+              <li><button class="nav-btn active" data-slide="0">01 -> IDENTITY</button></li>
+              <li><button class="nav-btn" data-slide="1">02 -> ARSENAL</button></li>
+              <li><button class="nav-btn" data-slide="2">03 -> CREATIONS</button></li>
+              <li><button class="nav-btn" data-slide="3">04 -> NETWORK</button></li>
+              <li><button class="nav-btn" data-slide="4">05 -> MOTIVE</button></li>
+              <li><a href="https://github.com/sunnyvayineni" target="_blank" rel="noopener noreferrer" class="nav-btn nav-life-btn">LIFE ↗</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Right Floating Controller Symbols Navigation -->
+  <nav class="side-dots-nav" aria-label="Slide Navigation Symbols">
+    <button class="dot-btn active" data-slide="0" title="01 -> IDENTITY">
+      <span class="gamer-symbol sym-blue">✕</span>
+    </button>
+    <button class="dot-btn" data-slide="1" title="02 -> ARSENAL">
+      <span class="gamer-symbol sym-red">○</span>
+    </button>
+    <button class="dot-btn" data-slide="2" title="03 -> CREATIONS">
+      <span class="gamer-symbol sym-pink">□</span>
+    </button>
+    <button class="dot-btn" data-slide="3" title="04 -> NETWORK">
+      <span class="gamer-symbol sym-green">△</span>
+    </button>
+    <button class="dot-btn" data-slide="4" title="05 -> MOTIVE">
+      <span class="gamer-symbol sym-orange">◇</span>
+    </button>
+  </nav>
+
+  <!-- Bottom-Right Floating Mini Window Preview -->
+  <aside class="mini-preview-widget" id="miniPreviewWidget" title="Click to view PreBreak project">
+    <div class="mini-preview-titlebar">
+      <span class="mini-dot dot-r"></span>
+      <span class="mini-dot dot-y"></span>
+      <span class="mini-dot dot-g"></span>
+      <span class="mini-preview-label">PreBreak.app</span>
+    </div>
+    <div class="mini-preview-screen">
+      <img src="assets/images/project-prebreak.png" alt="PreBreak Live Mini Preview" class="mini-preview-img" />
+    </div>
+  </aside>
+
+  <!-- Main Slides Track -->
+  <main class="slider-wrapper">
+    <div class="slider-track">
+
+      <!-- ====================================================================
+           SLIDE 01: OVERVIEW (Hero Section)
+           ==================================================================== -->
+      <section class="fp-slide" id="slide-overview">
+        <div class="container">
+          <div class="hero-content">
+            
+            <h1 class="hero-name">Vayineni Srivatsava <span class="hero-emoji">❤️‍🔥</span></h1>
+            <p class="hero-handle">(SUNNY / @SUNNY)</p>
+            
+            <hr class="hero-rule" />
+
+            <div class="hero-bio">
+              <p>I'm Srivatsava, though most people across the internet know me as <mark class="hl-blue">Sunny</mark>.</p>
+              
+              <p>At our core, I think we all just want to <mark class="hl-green">build things that solve real problems and run reliably</mark>. For me, that medium has always been clean architecture, distributed backends, and robust engineering.</p>
+              
+              <p>I didn't fall in love with programming because of complex theory or syntax. I fell in love with the quiet magic of turning an idea into a living, high-performance system. There is a deep, simple joy in staying up late solving a subtle edge case, tuning microservice response times until they are blazing fast, or writing an analysis engine — and then watching people use something you built from scratch.</p>
+              
+              <p>Right now, I'm pursuing Computer Science at <mark class="hl-green">KL University (2024 — 2028)</mark>, but my real classroom has always been curiosity. Whether it's building <mark class="hl-purple">deterministic AST regression analyzers in Python and Spring Boot</mark>, orchestrating Docker microservices, or deploying full-scale developer platforms to production, I create because it makes life more interesting. I want to build things that feel honest, run fast, and leave an impact.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SLIDE 02: ABOUT & TECHNICAL STACK
+           ==================================================================== -->
+      <section class="fp-slide" id="slide-about">
+        <div class="container">
+          <h2 class="section-title">02 -> ARSENAL &amp; TECHNICAL STACK</h2>
+
+          <div class="info-block">
+            
+            <!-- Row 1: EDUCATION (Fitted KL Logo & Details) -->
+            <div class="info-row">
+              <div class="info-label">EDUCATION</div>
+              <div class="info-value">
+                <div class="edu-container">
+                  <div class="klu-logo-box">
+                    <img src="assets/images/klu-logo.png" alt="KL University Logo" class="klu-logo-img" />
+                  </div>
+                  <div class="edu-details">
+                    <h3 class="edu-degree">B.Tech in Computer Science / Engineering</h3>
+                    <p class="edu-sub">KL University &mdash; Vijayawada (2024 &mdash; 2028)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Row 2: CORE FOCUS -->
+            <div class="info-row">
+              <div class="info-label">CORE FOCUS</div>
+              <div class="info-value core-focus-text">
+                <strong>Backend Systems &amp; Developer Infrastructure:</strong> Designing automated regression impact analyzers, deterministic AST code traversal engines, Docker containerized sandbox execution, and high-throughput microservices.
+              </div>
+            </div>
+
+            <!-- Row 3: TECH & TOOLS (Original Rich Interactive Skill Cards with Tooltips) -->
+            <div class="info-row">
+              <div class="info-label">TECH &amp; TOOLS</div>
+              <div class="info-value">
+                <div class="skills-showcase">
+                  
+                  <div class="skill-card">
+                    <i class="fa-brands fa-react skill-icon" style="color: #0284c7;"></i>
+                    <span class="skill-title">React.js ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>React.js</strong>
+                      <span>Component-driven frontend development, state management, and modern SPA interfaces.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-node-js skill-icon" style="color: #16a34a;"></i>
+                    <span class="skill-title">Node.js ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Node.js &amp; Express</strong>
+                      <span>Asynchronous backend runtime, REST API routing, and server-side logic.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-java skill-icon" style="color: #e11d48;"></i>
+                    <span class="skill-title">Spring Boot ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Java Spring Boot</strong>
+                      <span>Enterprise service-oriented backend framework, dependency injection &amp; microservices.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-python skill-icon" style="color: #d97706;"></i>
+                    <span class="skill-title">Python ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Python</strong>
+                      <span>High-level scripting, algorithmic data processing, and machine learning pipelines.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-bolt skill-icon" style="color: #009688;"></i>
+                    <span class="skill-title">FastAPI ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>FastAPI</strong>
+                      <span>High-speed asynchronous Python API framework for AST parsing and microservices.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-cube skill-icon" style="color: #111827;"></i>
+                    <span class="skill-title">Next.js 14 ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Next.js 14</strong>
+                      <span>React framework with App Router, server-side rendering, and production optimization.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-docker skill-icon" style="color: #2496ed;"></i>
+                    <span class="skill-title">Docker ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Docker Containers</strong>
+                      <span>Containerized sandbox environments, multi-stage builds, and microservices orchestration.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-database skill-icon" style="color: #336791;"></i>
+                    <span class="skill-title">PostgreSQL ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>PostgreSQL 16</strong>
+                      <span>Relational database management, ACID compliance, complex indexing, and migrations.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-server skill-icon" style="color: #dc382d;"></i>
+                    <span class="skill-title">Redis ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Redis Cache</strong>
+                      <span>In-memory caching layer for sub-millisecond query latency and rapid report access.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-database skill-icon" style="color: #2563eb;"></i>
+                    <span class="skill-title">MySQL ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>MySQL / SQL</strong>
+                      <span>Relational database management, schema design, index optimization, and ACID compliance.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-camera skill-icon" style="color: #0284c7;"></i>
+                    <span class="skill-title">OpenCV ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>OpenCV &amp; Computer Vision</strong>
+                      <span>Real-time video frame processing, multi-class object detection, and visual analytics.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-js skill-icon" style="color: #ca8a04;"></i>
+                    <span class="skill-title">JavaScript ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>JavaScript (ES6+)</strong>
+                      <span>Modern asynchronous syntax, DOM manipulation, APIs &amp; full-stack workflows.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-code skill-icon" style="color: #3178c6;"></i>
+                    <span class="skill-title">TypeScript ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>TypeScript</strong>
+                      <span>Strictly typed JavaScript for robust application development and type safety.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-c skill-icon" style="color: #4f46e5;"></i>
+                    <span class="skill-title">C Language ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>C Language</strong>
+                      <span>Low-level memory management, pointers, and foundational computer science logic.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-figma skill-icon" style="color: #db2777;"></i>
+                    <span class="skill-title">Figma ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Figma UI/UX</strong>
+                      <span>Wireframing, design systems, design tokens, and interactive UI prototypes.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-brands fa-git-alt skill-icon" style="color: #ea580c;"></i>
+                    <span class="skill-title">Git &amp; GitHub ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Version Control</strong>
+                      <span>Branch management, team collaboration, code reviews, and Git workflows.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-paper-plane skill-icon" style="color: #ea580c;"></i>
+                    <span class="skill-title">Postman ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Postman API Testing</strong>
+                      <span>Automated endpoint contract testing, mocking, and REST API documentation.</span>
+                    </span>
+                  </div>
+
+                  <div class="skill-card">
+                    <i class="fa-solid fa-network-wired skill-icon" style="color: #0d9488;"></i>
+                    <span class="skill-title">SOA &amp; REST ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Service-Oriented Architecture</strong>
+                      <span>Decoupled services, API gateways, payload validation &amp; scalable contracts.</span>
+                    </span>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Row 4: OPERATING SYSTEMS (Interactive Skill Cards) -->
+            <div class="info-row">
+              <div class="info-label">OPERATING SYSTEMS</div>
+              <div class="info-value">
+                <div class="skills-showcase">
+                  <div class="skill-card">
+                    <i class="fa-brands fa-linux skill-icon" style="color: #d97706;"></i>
+                    <span class="skill-title">Linux ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Linux Environment</strong>
+                      <span>Unix environment, bash scripting, server deployment, and terminal tools.</span>
+                    </span>
+                  </div>
+                  <div class="skill-card">
+                    <i class="fa-brands fa-apple skill-icon" style="color: #0f172a;"></i>
+                    <span class="skill-title">macOS ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>macOS</strong>
+                      <span>Primary Unix development workload environment.</span>
+                    </span>
+                  </div>
+                  <div class="skill-card">
+                    <i class="fa-brands fa-windows skill-icon" style="color: #0284c7;"></i>
+                    <span class="skill-title">Windows ↗</span>
+                    <span class="skill-tooltip">
+                      <strong>Windows</strong>
+                      <span>Cross-platform development testing and toolchains.</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Row 5: PERSONAL LIFE -->
+            <div class="info-row">
+              <div class="info-label">PERSONAL LIFE</div>
+              <div class="info-value">
+                <button class="action-black-pill" id="exploreProjectsBtn">
+                  <i class="fa-solid fa-bolt"></i>
+                  <span>Explore PreBreak Platform &amp; Live Deployment ↗</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SLIDE 03: WHAT PROJECTS I WORKED ON? (Strictly PreBreak Only)
+           ==================================================================== -->
+      <section class="fp-slide" id="slide-projects">
+        <div class="container">
+          <h2 class="section-title">03 -> WHAT I BUILT &bull; PREBREAK <span class="title-avatar">🧑‍💻</span></h2>
+
+          <!-- Category Filter Bar (Exact Waffy Style) -->
+          <div class="project-categories-bar">
+            <button class="cat-btn active" type="button">ALL WORKS (1)</button>
+            <button class="cat-btn" type="button">✔ COMPLETED (1)</button>
+            <button class="cat-btn disabled" type="button">ONGOING (0)</button>
+            <button class="cat-btn disabled" type="button">UPCOMING (0)</button>
+          </div>
+
+          <!-- Project Showcase Wrapper -->
+          <div class="project-showcase-container">
+            <article class="waffy-card">
+              
+              <!-- Card Header -->
+              <div class="card-header">
+                <div class="card-title-wrap">
+                  <h3 class="card-title">PreBreak</h3>
+                  <span class="card-subtitle">-> Know what breaks before you push</span>
+                </div>
+                <div class="badge-live">
+                  <span class="status-dot"></span>
+                  <span>LIVE PRODUCT</span>
+                </div>
+              </div>
+
+              <!-- 16:9 Banner Image Frame -->
+              <div class="card-banner-frame">
+                <img src="assets/images/project-prebreak.png" alt="PreBreak Live Platform Interface" class="card-banner-img" />
+              </div>
+
+              <!-- Description -->
+              <p class="card-description">
+                AI-powered code intelligence and pull request regression analysis platform that models multi-tier software repositories into deterministic AST dependency graphs to predict breaking changes before code merges into production.
+              </p>
+
+              <!-- Key Highlights Bullet List -->
+              <ul class="card-bullets">
+                <li>Multi-service architecture: Next.js 14 frontend, Spring Boot 3 enterprise core, and FastAPI AST analyzer.</li>
+                <li>Docker containerized sandbox running PostgreSQL 16 &amp; Redis caching for sub-50ms report queries.</li>
+                <li>Automated Git diff engine with line-by-line regression risk scoring &amp; GitHub webhook triggers.</li>
+                <li>AST-grounded Gemini AI Co-Pilot with automated test suite &amp; API contract verification.</li>
+              </ul>
+
+              <!-- Tags Row -->
+              <div class="card-tags-row">
+                <span class="tag-item tag-completed">✔ Completed</span>
+                <span class="tag-item">Next.js 14</span>
+                <span class="tag-item">Spring Boot 3</span>
+                <span class="tag-item">FastAPI</span>
+                <span class="tag-item">Docker</span>
+                <span class="tag-item">PostgreSQL 16</span>
+                <span class="tag-item">Vercel</span>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="card-buttons-row">
+                <a href="https://pre-break-sunnyvayinenis-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-solid-black external-link" data-name="PreBreak Web App" data-url="https://pre-break-sunnyvayinenis-projects.vercel.app">
+                  <span>Visit Website</span>
+                  <span>↗</span>
+                </a>
+                <a href="https://github.com/sunnyvayineni/PreBreak_" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-white-border external-link" data-name="PreBreak GitHub Repository" data-url="https://github.com/sunnyvayineni/PreBreak_">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub Repo</span>
+                  <span>↗</span>
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SLIDE 04: YOU CAN CONNECT WITH ME ON
+           ==================================================================== -->
+      <section class="fp-slide" id="slide-links">
+        <div class="container">
+          <h2 class="section-title">04 -> NETWORK &amp; COLLABORATE <span class="title-avatar">🧑‍💻</span></h2>
+
+          <div class="contact-grid">
+            
+            <!-- Card 1: GitHub -->
+            <a href="https://github.com/sunnyvayineni" target="_blank" rel="noopener noreferrer" class="contact-card external-link" data-name="GitHub" data-url="https://github.com/sunnyvayineni">
+              <div class="contact-card-left">
+                <i class="fa-brands fa-github contact-icon"></i>
+                <span class="contact-name">GitHub</span>
+              </div>
+              <div class="contact-card-right">
+                <span class="contact-handle">@sunnyvayineni</span>
+                <i class="fa-solid fa-circle-check check-verified"></i>
+                <span class="contact-arrow">↗</span>
+              </div>
+            </a>
+
+            <!-- Card 2: LinkedIn -->
+            <a href="https://www.linkedin.com/in/srivatsava-vayineni/" target="_blank" rel="noopener noreferrer" class="contact-card external-link" data-name="LinkedIn" data-url="https://www.linkedin.com/in/srivatsava-vayineni/">
+              <div class="contact-card-left">
+                <i class="fa-brands fa-linkedin contact-icon" style="color: #0a66c2;"></i>
+                <span class="contact-name">LinkedIn</span>
+              </div>
+              <div class="contact-card-right">
+                <span class="contact-handle">Vayineni Srivatsava</span>
+                <i class="fa-solid fa-circle-check check-verified"></i>
+                <span class="contact-arrow">↗</span>
+              </div>
+            </a>
+
+            <!-- Card 3: Email (Click to Copy Toast) -->
+            <div class="contact-card cursor-pointer" id="contactEmailCard" title="Click to copy email">
+              <div class="contact-card-left">
+                <i class="fa-solid fa-envelope contact-icon" style="color: #ea4335;"></i>
+                <span class="contact-name">Email</span>
+              </div>
+              <div class="contact-card-right">
+                <span class="contact-handle">vayinenisrivatsava@gmail.com</span>
+                <i class="fa-solid fa-copy copy-icon"></i>
+                <span class="contact-arrow">↗</span>
+              </div>
+            </div>
+
+            <!-- Card 5: PreBreak Platform -->
+            <a href="https://pre-break-sunnyvayinenis-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="contact-card external-link" data-name="PreBreak Platform" data-url="https://pre-break-sunnyvayinenis-projects.vercel.app">
+              <div class="contact-card-left">
+                <i class="fa-solid fa-bolt contact-icon" style="color: #f59e0b;"></i>
+                <span class="contact-name">PreBreak Platform</span>
+              </div>
+              <div class="contact-card-right">
+                <span class="contact-handle">Live on Vercel</span>
+                <i class="fa-solid fa-circle-check check-verified"></i>
+                <span class="contact-arrow">↗</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SLIDE 05: MOTTO (Exact Waffy Slide 1)
+           ==================================================================== -->
+      <section class="fp-slide" id="slide-motto">
+        <div class="container">
+          <div class="motto-content-wrap">
+            <h1 class="motto-headline">VENI VIDI VICI</h1>
+            <p class="motto-quote">&ldquo;I came, I saw, I conquered.&rdquo;</p>
+            <p class="motto-sub"><span class="author-tag">Vayineni Srivatsava (Sunny)</span> &bull; KL University (2024 &mdash; 2028)</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- External Confirmation Modal -->
+  <dialog class="visit-modal" id="visitModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span class="modal-tag">-> EXTERNAL LINK</span>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <h4 class="modal-title" id="modalTitle">Visit External Resource?</h4>
+      <p class="modal-text">You are about to open this resource in a new browser tab:</p>
+      <div class="modal-url-box" id="modalUrlBox">https://...</div>
+      <div class="modal-actions">
+        <button class="modal-btn modal-btn-cancel" id="modalCancelBtn">Cancel</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="modal-btn modal-btn-confirm" id="modalConfirmBtn">Open Link ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Toast Notification -->
+  <div class="toast-card" id="toast">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
