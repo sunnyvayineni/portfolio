@@ -22,11 +22,11 @@ function initSlideNavigation() {
   const miniPreviewWidget = document.getElementById('miniPreviewWidget');
 
   const slideTitles = [
-    '01 -> IDENTITY',
-    '02 -> ARSENAL',
-    '03 -> CREATIONS',
-    '04 -> NETWORK',
-    '05 -> MOTIVE'
+    '01 -> ABOUT',
+    '02 -> SKILLS',
+    '03 -> PROJECTS',
+    '04 -> CONTACT',
+    '05 -> MOTTO'
   ];
 
   function setActiveSlide(index) {
@@ -38,7 +38,7 @@ function initSlideNavigation() {
     dotBtns.forEach((btn) => btn.classList.toggle('active', parseInt(btn.getAttribute('data-slide'), 10) === index));
 
     if (mobileIndicator) {
-      mobileIndicator.textContent = slideTitles[index] || '01 -> IDENTITY';
+      mobileIndicator.textContent = slideTitles[index] || '01 -> ABOUT';
     }
   }
 
@@ -87,7 +87,7 @@ function initSlideNavigation() {
           navBtns.forEach((btn) => btn.classList.toggle('active', parseInt(btn.getAttribute('data-slide'), 10) === index));
           dotBtns.forEach((btn) => btn.classList.toggle('active', parseInt(btn.getAttribute('data-slide'), 10) === index));
           if (mobileIndicator) {
-            mobileIndicator.textContent = slideTitles[index] || '01 -> IDENTITY';
+            mobileIndicator.textContent = slideTitles[index] || '01 -> ABOUT';
           }
         }
       }
