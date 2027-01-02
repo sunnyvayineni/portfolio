@@ -26,7 +26,7 @@ function initSlideNavigation() {
     '02 -> SKILLS',
     '03 -> PROJECTS',
     '04 -> CONTACT',
-    '05 -> QUOTE'
+    '05 -> GOAL'
   ];
 
   function setActiveSlide(index) {
