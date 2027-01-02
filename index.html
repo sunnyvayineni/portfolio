@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Vayineni Srivatsava (Sunny) — Portfolio</title>
-  <meta name="description" content="Personal portfolio of Vayineni Srivatsava (Sunny). Builder, software developer, and B.Tech CSE student at KL University (2024-2028). Creator of PreBreak." />
+  <meta name="description" content="Personal portfolio of Vayineni Srivatsava (Sunny). Builder, software developer, and B.Tech CSE student at KL University (2024-2028). Creator of PreBreak and RuuPay." />
   
   <!-- Modern Clean Typography: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
       <span class="mini-dot dot-r"></span>
       <span class="mini-dot dot-y"></span>
       <span class="mini-dot dot-g"></span>
-      <span class="mini-preview-label">PreBreak.app</span>
+      <span class="mini-preview-label">PreBreak</span>
     </div>
     <div class="mini-preview-screen">
       <img src="assets/images/project-prebreak.png" alt="PreBreak Live Mini Preview" class="mini-preview-img" />
@@ -347,7 +347,7 @@
               <div class="info-value">
                 <button class="action-black-pill" id="exploreProjectsBtn">
                   <i class="fa-solid fa-bolt"></i>
-                  <span>Explore PreBreak Platform &amp; Live Deployment ↗</span>
+                  <span>Explore PreBreak &amp; RuuPay, both live ↗</span>
                 </button>
               </div>
             </div>
@@ -357,16 +357,16 @@
       </section>
 
       <!-- ====================================================================
-           SLIDE 03: WHAT PROJECTS I WORKED ON? (Strictly PreBreak Only)
+           SLIDE 03: WHAT PROJECTS I WORKED ON? (PreBreak and RuuPay)
            ==================================================================== -->
       <section class="fp-slide" id="slide-projects">
         <div class="container">
-          <h2 class="section-title">03 -> WHAT I BUILT &bull; PREBREAK <span class="title-avatar">🧑‍💻</span></h2>
+          <h2 class="section-title">03 -> WHAT I BUILT &bull; PREBREAK &amp; RUUPAY <span class="title-avatar">🧑‍💻</span></h2>
 
           <!-- Category Filter Bar (Exact Waffy Style) -->
           <div class="project-categories-bar">
-            <button class="cat-btn active" type="button">ALL WORKS (1)</button>
-            <button class="cat-btn" type="button">✔ COMPLETED (1)</button>
+            <button class="cat-btn active" type="button">ALL WORKS (2)</button>
+            <button class="cat-btn" type="button">✔ COMPLETED (2)</button>
             <button class="cat-btn disabled" type="button">ONGOING (0)</button>
             <button class="cat-btn disabled" type="button">UPCOMING (0)</button>
           </div>
@@ -423,6 +423,64 @@
                   <span>↗</span>
                 </a>
                 <a href="https://github.com/sunnyvayineni/PreBreak_" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-white-border external-link" data-name="PreBreak GitHub Repository" data-url="https://github.com/sunnyvayineni/PreBreak_">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub Repo</span>
+                  <span>↗</span>
+                </a>
+              </div>
+
+            </article>
+
+            <article class="waffy-card">
+
+              <!-- Card Header -->
+              <div class="card-header">
+                <div class="card-title-wrap">
+                  <h3 class="card-title">RuuPay</h3>
+                  <span class="card-subtitle">-> A payment app with play money</span>
+                </div>
+                <div class="badge-live">
+                  <span class="status-dot"></span>
+                  <span>OPEN SOURCE</span>
+                </div>
+              </div>
+
+              <!-- 16:9 Banner Image Frame -->
+              <div class="card-banner-frame">
+                <img src="assets/images/project-ruupay.png" alt="The start page of RuuPay" class="card-banner-img" loading="lazy" />
+              </div>
+
+              <!-- Description -->
+              <p class="card-description">
+                Pay friends by QR code or Pay ID, split a bill, recharge a phone and see the other person's balance change at once. It is a demo with play money and is not connected to any bank.
+              </p>
+
+              <!-- Key Highlights Bullet List -->
+              <ul class="card-bullets">
+                <li>The server is written in Rust. Every payment is one database transaction, so money either arrives or never leaves.</li>
+                <li>Pressing Pay twice, or losing the connection, never charges twice. A test stops the server during 60 payments to check it.</li>
+                <li>The payment history is linked entry by entry, so a changed entry can be found.</li>
+                <li>Login cookies that scripts cannot read, hashed passwords and PINs, and a limit on wrong tries.</li>
+              </ul>
+
+              <!-- Tags Row -->
+              <div class="card-tags-row">
+                <span class="tag-item tag-completed">✔ Completed</span>
+                <span class="tag-item">Rust</span>
+                <span class="tag-item">Next.js 16</span>
+                <span class="tag-item">TypeScript</span>
+                <span class="tag-item">PostgreSQL</span>
+                <span class="tag-item">Docker</span>
+                <span class="tag-item">Vercel</span>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="card-buttons-row">
+                <a href="https://ruupay.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-solid-black external-link" data-name="RuuPay Web App" data-url="https://ruupay.vercel.app">
+                  <span>Visit Website</span>
+                  <span>↗</span>
+                </a>
+                <a href="https://github.com/sunnyvayineni/RuuPay" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-white-border external-link" data-name="RuuPay GitHub Repository" data-url="https://github.com/sunnyvayineni/RuuPay">
                   <i class="fa-brands fa-github"></i>
                   <span>GitHub Repo</span>
                   <span>↗</span>
@@ -488,6 +546,19 @@
               <div class="contact-card-left">
                 <i class="fa-solid fa-bolt contact-icon" style="color: #f59e0b;"></i>
                 <span class="contact-name">PreBreak Platform</span>
+              </div>
+              <div class="contact-card-right">
+                <span class="contact-handle">Live on Vercel</span>
+                <i class="fa-solid fa-circle-check check-verified"></i>
+                <span class="contact-arrow">↗</span>
+              </div>
+            </a>
+
+            <!-- Card 6: RuuPay -->
+            <a href="https://ruupay.vercel.app" target="_blank" rel="noopener noreferrer" class="contact-card external-link" data-name="RuuPay" data-url="https://ruupay.vercel.app">
+              <div class="contact-card-left">
+                <i class="fa-solid fa-indian-rupee-sign contact-icon" style="color: #f59e0b;"></i>
+                <span class="contact-name">RuuPay</span>
               </div>
               <div class="contact-card-right">
                 <span class="contact-handle">Live on Vercel</span>

@@ -78,7 +78,7 @@ function initSlideNavigation() {
     });
   }
 
-  // IntersectionObserver for ScrollSpy
+  // IntersectionObserver for ScrollSpy: the slide in the middle of the screen, however tall it is
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -92,7 +92,7 @@ function initSlideNavigation() {
         }
       }
     });
-  }, { threshold: 0.5 });
+  }, { rootMargin: '-50% 0px -50% 0px' });
 
   slides.forEach((s) => observer.observe(s));
 

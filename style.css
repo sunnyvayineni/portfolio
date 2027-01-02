@@ -697,8 +697,11 @@ mark.hl-purple {
 
 .project-showcase-container {
   width: 100%;
-  max-width: 660px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1.5rem;
 }
+
 
 .waffy-card {
   background: #ffffff;
@@ -835,6 +838,7 @@ mark.hl-purple {
 }
 
 .card-buttons-row {
+  margin-top: auto; /* level in both cards */
   display: flex;
   align-items: center;
   gap: 0.65rem;
