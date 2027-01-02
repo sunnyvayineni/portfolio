@@ -387,10 +387,21 @@ body {
 .hero-bio {
   display: flex;
   flex-direction: column;
-  gap: 1.15rem;
-  font-size: 1.05rem;
+  gap: 1.25rem;
+  max-width: 70ch;
+  font-size: 1.08rem;
   color: #1f2937;
   line-height: 1.75;
+  text-wrap: pretty;
+}
+
+.hero-lead {
+  font-size: clamp(1.25rem, 2.6vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  color: #000000;
+  text-wrap: balance;
 }
 
 /* Authentic Gentle Pastel Markers */
@@ -540,7 +551,26 @@ mark.hl-purple {
   color: #000000;
 }
 
-/* Original Rich Skills Showcase & Tooltips (User Preferred) */
+/* Skills in small named groups */
+.skill-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.skill-group {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.skill-group-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
 .skills-showcase {
   display: flex;
   flex-wrap: wrap;
@@ -1124,5 +1154,7 @@ mark.hl-purple {
   .mobile-current-slide { display: block; }
   .info-row { grid-template-columns: 1fr; gap: 0.5rem; }
   .motto-headline { white-space: normal; }
+  .skill-group { grid-template-columns: 1fr; gap: 0.5rem; }
+  .skill-tooltip { display: none; }
   .edu-container { flex-direction: column; align-items: flex-start; }
 }
